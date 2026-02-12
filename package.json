@@ -1,6 +1,6 @@
 {
   "name": "nginx-pretty",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "git init",
   "main": "cli.js",
   "bin": {
@@ -33,6 +33,10 @@
     "README.md",
     "LICENSE"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dxmari/nginx-pretty.git"
+  },
   "engines": {
     "node": ">=14.0.0"
   },
