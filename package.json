@@ -1,0 +1,53 @@
+{
+  "name": "nginx-pretty",
+  "version": "1.0.8",
+  "description": "git init",
+  "main": "cli.js",
+  "bin": {
+    "nginx-pretty": "cli.js"
+  },
+  "keywords": [
+    "nginx",
+    "formatter",
+    "beautifier",
+    "config",
+    "cli",
+    "pretty",
+    "diff",
+    "validate",
+    "apply",
+    "nginx-pretty",
+    "safe-nginx-apply",
+    "nginx-formatter",
+    "nginx-formatter-cli",
+    "nginx-formatter-cli-safe",
+    "pretty-nginx-apply",
+    "prettify-nginx",
+    "prettifier"
+  ],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "cli.js",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "scripts": {
+    "build:pkg": "pkg cli.js --output nginx-pretty --targets node18-linux-x64,node18-darwin-x64,node18-darwin-arm64"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "pkg": {
+    "assets": [
+      "node_modules/nginxbeautifier/**"
+    ]
+  },
+  "dependencies": {
+    "nginxbeautifier": "^1.0.19"
+  }
+}

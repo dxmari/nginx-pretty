@@ -1,0 +1,8 @@
+node_modules/
+*.log
+nginx-pretty
+nginx-pretty-*
+.DS_Store
+README_safe-nginx-apply.md
+.cursor/
+bash.sh
